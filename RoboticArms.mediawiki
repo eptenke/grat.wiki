@@ -5,3 +5,18 @@
 Whatever arm is selected, there are things that an arm MUST do:
 
 * rotate an object in two axes.  Thus [[pyBot|https://www.jjrobots.com/product/pybot-robotic-arm]] by jjRobots is more suitable for pick and place than for our purposes.
+
+== Intake from Contributing.md ==
+
+It needs to be:
+* programmable
+* affordable
+* extensible
+* sturdy enough
+* open source
+
+The Annin AR2 and AR3 look promising, but the hardware and servo kits are more than $800 alone.  Similar with evez0r.  
+
+Perhaps if we were clever with one of the arms available on Amazon for less than $200?  Even the weaker arms might be able to accomplish much using simple machines and mechanical advantage.
+
+Anyway, selection of arms discussion can be taken up in the email list.  Drop in and say Hi. 
