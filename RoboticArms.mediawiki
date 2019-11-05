@@ -28,7 +28,7 @@ The load may be a problem, especially if we want to build another such arm.  How
 
 BCN3D Moveo
 
-Niryo One
+[[Niryo One|https://niryo.com/fr/niryo-one-fr/]]: 1800€ for a kit.  Too expensive
 
 Dobot
 
