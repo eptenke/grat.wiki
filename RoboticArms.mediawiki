@@ -8,7 +8,7 @@ Whatever arm is selected, there are things that an arm MUST do:
 
 How many axes of rotation are needed at the actuator head?
 
-One primary assembly action is screwing in a screw.  If the object we are screwing into were a nice cube, perhaps we could get away with two axes of rotation for whatever object we are holding (the screw in this case).  However, most of the time, we are going to need to either rotate the screw or the object we’re screwing into at any arbitrary angle.  This means we need three degrees of rotation for the object we are holding.
+One primary assembly action is screwing in a screw.  Most of the time, we are going to need to orient our screw at any arbitrary angle.  This means we need three degrees of rotation for the object we are holding.  Pick and place SCARA arms that have translation in three axes but only rotation in one axis will be insufficient for our needs.
 
 == Evaluation of Particular Arms ==
 
