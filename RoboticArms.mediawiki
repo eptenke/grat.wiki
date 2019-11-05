@@ -22,6 +22,10 @@ One axis of rotation will be providing the screw’s rotation.  Can this transla
 
 [[pyBot|https://www.jjrobots.com/product/pybot-robotic-arm]] by jjRobots: can only rotate an object in one axis, and thus is more suitable for pick and place than for our purposes.
 
+[[thor|https://github.com/AngelLM/Thor]] is a 6-axis (yaw-roll-roll-yaw-roll-yaw) arm.  Completely open source and printable.  The end effectuator is modular, allowing for different toolheads.  Maximum load in worst position is 750g.
+
+The load may be a problem, especially if we want to build another such arm.  How much does a Thor weigh?
+
 == Intake from Contributing.md ==
 
 It needs to be:
