@@ -16,7 +16,7 @@ Pick and place SCARA arms that have translation in three axes but only rotation 
 
 When screwing in a screw, we must also translate the actuator along that arbitrary axis the screw resides in.  
 
-One axis of rotation will be providing the screw’s rotation.  Can this translation be completely accomplished by the other two axes?
+One axis of rotation will be providing the screw’s rotation.  Can this translation be completely accomplished with the other two axes of rotation?
 
 == Evaluation of Particular Arms ==
 
