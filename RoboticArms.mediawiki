@@ -26,6 +26,18 @@ One axis of rotation will be providing the screw’s rotation.  Can this transla
 
 The load may be a problem, especially if we want to build another such arm.  How much does a Thor weigh?
 
+BCN3D Moveo
+
+Niryo One
+
+Dobot
+
+evez0r
+
+Evil Minion
+
+
+
 == Intake from Contributing.md ==
 
 It needs to be:
