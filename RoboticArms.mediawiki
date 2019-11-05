@@ -4,13 +4,19 @@
 
 Whatever arm is selected, there are things that an arm MUST do:
 
-=== Rotation ===
+=== Actuator Rotation ===
 
 How many axes of rotation are needed at the actuator head?
 
 One primary assembly action is screwing in a screw.  Most of the time, we are going to need to orient our screw at any arbitrary angle.  This means we need three degrees of rotation for the object we are holding.  You might think of this as two axes of rotation to create a universal joint, and the third axis to supply the rotation.
 
 Pick and place SCARA arms that have translation in three axes but only rotation in one axis will be insufficient for our needs.
+
+== Actuator Translation ==
+
+When screwing in a screw, we must also translate the actuator along that arbitrary axis the screw resides in.  
+
+One axis of rotation will be providing the screw’s rotation.  Can this translation be completely accomplished by the other two axes?
 
 == Evaluation of Particular Arms ==
 
