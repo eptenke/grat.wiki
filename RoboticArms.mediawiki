@@ -6,7 +6,7 @@ Whatever arm is selected, there are things that an arm MUST do:
 
 * rotate an object in two axes
 
-== Evaluation of Particular Arms
+== Evaluation of Particular Arms ==
 
 [[pyBot|https://www.jjrobots.com/product/pybot-robotic-arm]] by jjRobots: can only rotate an object in one axis, and thus is more suitable for pick and place than for our purposes.
 
