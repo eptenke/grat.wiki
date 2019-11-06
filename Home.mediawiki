@@ -6,6 +6,8 @@ GRAT stands for GRAT Robotics Assembly Toolkit.  GRAT (or alternatively OpenGRAT
 
 Eventually, the aim is to democratize robotics, affording an inexpensive way to bootstrap into supplying for oneself, and offering a manageable means to track multiple open robotics projects.
 
+If you’re unsure this is a good idea, see [[Concerns]].
+
 = Getting Started =
 
 == Requirements ==
