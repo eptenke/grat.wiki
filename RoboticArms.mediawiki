@@ -12,7 +12,7 @@ One primary assembly action is screwing in a screw.  Most of the time, we are go
 
 Pick and place SCARA arms that have translation in three axes but only rotation in one axis will be insufficient for our needs.
 
-== Actuator Translation ==
+=== Actuator Translation ===
 
 When screwing in a screw, we must also translate the actuator along that arbitrary axis the screw resides in.  
 
