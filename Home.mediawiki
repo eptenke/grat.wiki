@@ -10,7 +10,11 @@ Eventually, the aim is to democratize robotics, affording an inexpensive way to 
 
 Currently the project has no code.  We need help!
 
-It is likely that, at a minimum, you will need a 3D printer and a programmable robotic arm, giving us a way to make parts and move them.  Printers tend to be better suited for printing than robotic arms: cartesian travel facilitates more even print resolution over the entire space of the print rather than rotational sectors.  This project also recognizes the open source principle that many smaller machines can do more by doing their jobs well in concert than a monolithic machine may do alone.
+It is likely that, at a minimum, you will need a 3D printer and a programmable robotic arm, giving us a way to make parts and move them.  
+
+Why not a multipurpose arm that can print, such as evez0r or dobot? Printers tend to be better suited for printing than robotic arms: cartesian travel facilitates more even print resolution over the entire space of the print rather than rotational sectors.  But a multipurpose bot may work well here, if you have one.
+
+This project also recognizes the open source principle that many smaller machines can do more by doing their jobs well in concert than a monolithic machine may do alone.  One may want several printers serviced by one arm, for example.  It could be that an arm could reorient a complex print, or work in concert with a printer to serve as a continually rotating bed.
 
 Given that even the project founder needs to experiment yet, we have no officially supported printer or arm platforms yet.  See [[RoboticArms|robotic arms]] for considerations when selecting arms, and [[3dPrinters|3D Printers]] when selecting printers.
 
