@@ -30,7 +30,7 @@ BCN3D Moveo
 
 [[Niryo One|https://niryo.com/fr/niryo-one-fr/]]: 1800€ for a kit.  Too expensive
 
-Dobot
+Dobot: there is one [[Dobot project|https://www.kickstarter.com/projects/dobot/dobot-robotic-arm-for-everyone-arduino-and-open-so/posts ]] claiming to be open source, but it is not yet out of kickstarter.
 
 evez0r
 
