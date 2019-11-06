@@ -10,4 +10,4 @@ Similarly, there were once concerns that programs compiling other programs would
 
 What we are doing is little different than the BSD ports buildchain that can automatically make and install a high level program out of hundreds of little ones.  Ultimate control over what is built and when may be at a higher level, but control is still maintained and no real autonomy is even the goal.  Same here, but just including hardware builds.
 
-Stargate-stule replicators are different in several ways.  They had closed loop autonomy that required no operator input.  They had no dictated bounds to operate within.  They had a directive to reproduce without limit.  These seem like profoundly bad ideas.
+Stargate-style replicators are different in several ways.  They had closed loop autonomy that required no operator input.  They had no dictated bounds to operate within.  They had a directive to reproduce without limit.  These seem like profoundly bad ideas.
