@@ -32,5 +32,5 @@ Add disassembly of every current build target.  Non-printables into storage.
 == Release 4.0 ==
 Experimentation with minimal bootstrap kits has to wait until now.  This may require the inclusion or creation of other projects.  For example, if feedstock recycling has not yet been done, then we will need to add a feedstock recycler to the suite as part of this release.
 
-== Release 4.0 ==
+== Release 5.0 ==
 Automatic updates, repository, dependencies.  Multi-project builds and dependency resolution.
