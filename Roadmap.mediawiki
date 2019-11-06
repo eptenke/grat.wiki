@@ -14,7 +14,7 @@ Able to completely build any project.  Perhaps building something not a GRAT wil
 The first major goal and release target is to create a crippled GRAT: a minimally self-compiling compiler, not including printer.  We will make the reasonable assumption that people are coming to this with their own printers, and can at first consider printer assembly out of scope.  Basic tools toward this end will be a 3D printer and a programmable robotic arm.  It is unknown what form this will take.  
 
 == Release 2.0 ==
-Able to build to build every GRAT tool automatically.
+Able to build to build every GRAT tool automatically.  These tools are preferred to be other projects maintained elsewhere.  We provide standards, libraries, and glue.
 
 == Release 3.0 ==
 Able to assemble and disassemble every build target
