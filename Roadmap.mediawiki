@@ -36,4 +36,8 @@ Experimentation with minimal bootstrap kits has to wait until now.  This may req
 Automatic updates, repository, dependencies.  Multi-project builds and dependency resolution.
 
 == Release 6.0 ==
-Complete supply chain control.  Every part that goes into a GRAT bot can be created from within the GRAT system.
+Complete supply chain control.  Parts needed for GRAT bots can be created from within the GRAT system.  Not absolutely everything, just economical things.  Making our own stepper motors, for example.  Our own driver boards, maybe even the PCBs and microcontrollers.  Whatever is profitable
+
+== Release 7.0 ==
+COMPLETE supply chain control.  Able to mine, smelt, grow, and discover anything needed.
+
