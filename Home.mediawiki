@@ -30,6 +30,8 @@ The first step will be to assist assembly of any project in any way with the arm
 
 See [[Roadmap]] for additional plans.
 
+{{Roadmap}}
+
 == Intake from Readme ==
 
 Good candidates for an arm should be desktop-sized, affordable, open source, and programmable.  An Annin AR2 might be a good first place to look.  The AR2 and AR3 have project goals in line with ours, and are touted to put robotics within grasp of the common user.  They're also supposedly printable, though aluminum construction may be preferred.  If plastic extrusion is possible for an AR2 parts, this might be a good starting place.  However, it is quite expensive.
