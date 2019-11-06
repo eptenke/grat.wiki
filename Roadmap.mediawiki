@@ -34,3 +34,6 @@ Experimentation with minimal bootstrap kits has to wait until now.  This may req
 
 == Release 5.0 ==
 Automatic updates, repository, dependencies.  Multi-project builds and dependency resolution.
+
+== Release 6.0 ==
+Complete supply chain control.  Every part that goes into a GRAT bot can be created from within the GRAT system.
