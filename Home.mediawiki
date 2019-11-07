@@ -1,8 +1,9 @@
+
 Welcome to the GRAT wiki!
 
 = Description =
 
-GRAT stands for GRAT Robotics Assembly Toolkit.  GRAT (or alternatively OpenGRAT) aims to be the hardware equivalent of a compiler and linker, able to compile and decompile itself as well as other bots and machines.  This should enable repositories of robotics projects, able to autoupdate and autobuild.
+GRAT stands for GRAT Robotics Assembly Toolkit.  GRAT (or alternatively OpenGRAT) aims to be the hardware equivalent of a compiler and linker, able to compile and decompile itself as well as other bots and machines.  This should enable repositories of robotics projects, able to autoupdate and autobuild.  Bots that make bots!
 
 Eventually, the aim is to democratize robotics, affording an inexpensive way to bootstrap into supplying for oneself, and offering a manageable means to track multiple open robotics projects.
 
