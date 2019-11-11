@@ -28,7 +28,7 @@ Given that even the project founder needs to experiment yet, we have no official
 == Immediate Goals ==
 The first step will be to assist assembly of any project in any way with the arm.  Ideas for assisting in builds include:
 
-* reloading printer feedstock
+* reloading printer feedstock (though on my MP mini delta, this task is more than a single arm could handle.  Perhaps two arms will be necessary?)
 * assisted reload: detect print finish via software, fire off arm to move the print, fire off printer on a second part
 * auto attaching grip spots to print files
 * checking for print errors or basic dimensions
