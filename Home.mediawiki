@@ -32,5 +32,6 @@ The first step will be to assist assembly of any project in any way with the arm
 * assisted reload: detect print finish via software, fire off arm to move the print, fire off printer on a second part
 * auto attaching grip spots to print files
 * checking for print errors or basic dimensions
+* discovering or creating command line tools for automated slicing and printing, including generation of support and adhesion structures
 
 See [[Roadmap]] for additional plans.
