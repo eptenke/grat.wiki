@@ -1,5 +1,14 @@
 = Robotic Arms =
 
+== Summary ==
+See below for details, but my current inclinations are these:
+
+Thor is promising, being highly printable with a modular end effector.  However, it may too light duty for our needs, and has some issues with melting from motor heat.
+
+The AR2/AR3 is expensive, using multiple materials, so harder to reproduce by the project itself.  But it is heavier duty.
+
+I’m inclined to start with two Thor arms and see where that can get me.  We may have to open up the joints on the Thor a bit to provide better ventilation.
+
 == Requirements ==
 
 Whatever arm is selected, there are things that an arm MUST do:
