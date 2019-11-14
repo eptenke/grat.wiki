@@ -11,3 +11,11 @@ Similarly, there were once concerns that programs compiling other programs would
 What we are doing is little different than the BSD ports buildchain that can automatically make and install a high level program out of hundreds of little ones.  Ultimate control over what is built and when may be at a higher level, but control is still maintained and no real autonomy is even the goal.  Same here, but just including hardware builds.
 
 Stargate-style replicators are different in several ways.  They had closed loop autonomy that required no operator input.  They had no dictated bounds to operate within.  They had a directive to reproduce without limit.  These seem like profoundly bad ideas.
+
+== Uh... Robotics isn’t far enough along yet... ==
+
+Smart robotics isn’t far enough along yet.  Totally agreed.  Dumb robotics, however, could tackle this project and more, with today’s tech.
+
+Following a KISS approach, literally keeping the bots as stupid as possible, keeping decisions with the designers instead of in the bots, will make this possible.  If we can tag and markup the physical objects with handles and handling instructions, then that’s all the less coding and fragility we have to code into the bot.
+
+Let someone else code a bot that can pass for a human.  We want a tool that can get stuff done in the physical space yesterday.
