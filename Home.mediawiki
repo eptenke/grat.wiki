@@ -15,7 +15,7 @@ If you’re unsure this is a good idea, see [[Concerns]].
 
 Currently the project has no code.  We need help!
 
-You will want to check the [Guidelines] page.
+You will want to check the [[Guidelines]] page.
 
 It is likely that, at a minimum, you will need a 3D printer and a programmable robotic arm, giving us a way to make parts and move them.  
 
