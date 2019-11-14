@@ -1,0 +1,7 @@
+= Grots =
+
+Alternatively GRAT-bots or grunt-bots.  These are the hardware we will program to get the job done.
+
+We are not trying to program intelligent robotics.  That’s someone else’s quest.  In fact, we’re trying to keep them as stupid as possible.
+
+See [[Guidelines]] for more discussion.
