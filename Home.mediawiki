@@ -15,6 +15,8 @@ If you’re unsure this is a good idea, see [[Concerns]].
 
 Currently the project has no code.  We need help!
 
+You will want to check the [Guidelines] page.
+
 It is likely that, at a minimum, you will need a 3D printer and a programmable robotic arm, giving us a way to make parts and move them.  
 
 Why not a multipurpose arm that can print, such as evez0r or dobot? Printers tend to be better suited for printing than robotic arms: cartesian travel facilitates more even print resolution over the entire space of the print rather than rotational sectors.  The higher rotational inertia of an arm will make it more likely to skip steps on the steppers.  But a multipurpose bot may work well here, if you have one.  
