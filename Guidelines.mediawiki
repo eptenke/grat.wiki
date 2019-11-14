@@ -1,0 +1,13 @@
+= Guidelines =
+
+== KISS ==
+
+Keep It Simple, Stupid.
+
+Literally.  Keep the bots stupid.
+
+The quest to program intelligent bots can be taken up by someone else.  That would add way too much complexity.  Any time we can keep things simpler by moving the intelligence out of the bot and into the design will add robustness, simplify testing, and get more done faster.
+
+For example, we might:
+* add grip points to print files, to remove the decision where to grip and how
+* add QR codes to print files, to identify pieces and grip points
