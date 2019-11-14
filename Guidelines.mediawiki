@@ -12,4 +12,5 @@ For example, we might:
 * add grip points to print files, to remove the decision where to grip and how
 * add QR codes to print files, to identify pieces and grip points
 
+
 If this is so offensive to your ideal mental image of a robot, then call them something else if you have to.  Grat bots.  Grots.  Something.
