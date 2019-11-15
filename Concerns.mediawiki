@@ -14,7 +14,7 @@ Stargate-style replicators are different in several ways.  They had closed loop 
 
 == Uh... Robotics isn’t far enough along yet... ==
 
-Smart robotics isn’t far enough along yet.  Totally agreed.  Dumb robotics, however, could tackle this project and more, with today’s tech.
+Smart robotics isn’t far enough along yet.  Totally agreed.  Dumb robotics, however stand a better chance.
 
 Following a KISS approach, literally keeping the bots as stupid as possible, keeping decisions with the designers instead of in the bots, will make this possible.  If we can tag and markup the physical objects with handles and handling instructions, then that’s all the less coding and fragility we have to code into the bot.
 
